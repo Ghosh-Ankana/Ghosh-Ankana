@@ -137,9 +137,6 @@ The skills I know to apply in projects.
 <br/>
 
 
-
-A few milestones that represent my growth and journey.
-
 | SymPredAI Launch | The offical launch of my first AI powered website | 2026 |
 |:--|:--|:--:|
 | DVSF Placing | 3rd Place | 2026 |
@@ -154,11 +151,16 @@ A few milestones that represent my growth and journey.
     src="https://github-readme-stats.vercel.app/api?username=ghosh-ankana&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=9275BE&icon_color=A88BD1&text_color=625A70" />
   <img width="49%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghosh-ankana&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9275BE&text_color=625A70" />
+    height = "180"
+    width = "49%"
 </p>
 
 <p align="center">
   <img width="90%"
     src="https://github-readme-streak-stats.herokuapp.com/?user=ghosh-ankana&hide_border=true&background=FFFFFF&ring=9275BE&fire=B49AD9&currStreakLabel=9275BE&sideLabels=625A70&dates=888888" />
+    height = "180"
+    width = "49%"
+
 </p>
 
 <br/> 
