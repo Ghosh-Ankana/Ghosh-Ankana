@@ -4,8 +4,12 @@
   <b>Interested in Engineering | Creative Thinker | Problem Solver</b>
 </p> -->
 
-<p align="center">
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=A88BD1&width=435&lines=Interested+in+Engineering;SymPredAI+Developer;1st+Place+Computer+Science+DCSF+2026;3rd+Place+Computer+Science+DVSF+2026;Pennsylvania+Association+of+School+Retirees+Award+2026;Merck+Science+Achievement+Award+2026)](https://git.io/typing-svg) </p>
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=A88BD1&width=435&lines=Interested+in+Engineering;SymPredAI+Developer;1st+Place+Computer+Science+DCSF+2026;3rd+Place+Computer+Science+DVSF+2026;Pennsylvania+Association+of+School+Retirees+Award+2026;Merck+Science+Achievement+Award+2026)]"
+      alt="Typing SVG" />
+  </a>
+</div>
 
 
 <br/>
