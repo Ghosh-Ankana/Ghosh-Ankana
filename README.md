@@ -152,8 +152,8 @@ The skills I know to apply in projects.
     height = "180"
     width = "49%"/>
   <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghosh-ankana&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9275BE&text_color=625A70&card_width=300"
-    height = "540"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghosh-ankana&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9275BE&text_color=625A70&card_width=350"
+    height = "180"
     width = "49%"/>
 </p>
 
