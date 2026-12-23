@@ -131,7 +131,7 @@ of and explain what you learned.
 The skills I know to apply in projects.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,arduino,py,pycharm" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,arduino,py,pycharm,swift" />
 </p>
 
 <br/>
