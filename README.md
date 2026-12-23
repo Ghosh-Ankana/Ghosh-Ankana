@@ -1,10 +1,167 @@
-My name is Ankana Ghosh!
+<h1 align="center">Ankana Ghosh</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF1E98&width=435&lines=SymPredAI+Developer;Interested+in+Engineering+)](https://git.io/typing-svg)
+<!-- <p align="center">
+  <b>Interested in Engineering | Creative Thinker | Problem Solver</b>
+</p> -->
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=A88BD1&width=435&lines=Interested+in+Engineering;SymPredAI+Developer;1st+Place+Computer+Science+DCSF+2026;3rd+Place+Computer+Science+DVSF+2026;Pennsylvania+Association+of+School+Retirees+Award+2026;Merck+Science+Achievement+Award+2026)](https://git.io/typing-svg)
+
+
+<br/>
+
 
 I am currently a freshman and have been coding since 4th grade.
 The first code that caught my attention was the library of Python Turtle :)
 
-My current project is a website called SymPredAI, a webiste to democratize health knowledge by using human-centered design, and explainable AI to make complex health information understandable, empowering informed learning and health literacy while remaining strictly educational and not a tool for medical diagnosis.
+```js
+const developer = {
+  name: "Ankana Ghosh",
+  interests: ["AI Application in Different ", "Engineering"],
+  currentlyLearning: "HTML/CSS",
+  currentlyBuilding: "SymPredAI",
+};
+```
 
-My past projects: Basic Python Concepts for Kids (on Youtube @WorkHard-WinEasy), Comparing Machine Learning Models for Symptom-Based Disease Diagnosis, Real Time Drowsiness Detection in Surveillance Monitoring
+<br/>
+
+A collection of projects brought from ideas.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="left">01. SymPredAI</h3>
+
+<a href="https://github.com/Ghosh-Ankana/SymPredAI">
+</a>
+
+A website to democratize health knowledge by using human-centered design, and explainable AI to make complex health information understandable, empowering informed learning and health literacy while remaining strictly educational and not a tool for medical diagnosis.
+
+
+
+`Python` `HTML` `CSS`
+
+<a href="https://sympredai.onrender.com">Live Demo ↗</a> ·
+
+</td>
+
+<!-- <td width="50%" valign="top">
+
+<h3 align="left">02. Project Two</h3>
+
+<a href="PROJECT_URL">
+  <img src="PROJECT_IMAGE_URL"
+  width="100%"
+  alt="Project Two preview"/>
+</a>
+
+**What it does**
+
+A concise description of another project,
+its purpose, and what makes it interesting.
+
+**Built with**
+
+`Python` `Flask` `SQL`
+
+<a href="PROJECT_URL">Live Demo ↗</a> ·
+<a href="REPOSITORY_URL">Source Code ↗</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="left">03. Project Three</h3>
+
+<a href="PROJECT_URL">
+  <img src="PROJECT_IMAGE_URL"
+  width="100%"
+  alt="Project Three preview"/>
+</a>
+
+**What it does**
+
+Describe the functionality and your
+contribution to this project.
+
+**Built with**
+
+`JavaScript` `Node.js` `MongoDB`
+
+<a href="PROJECT_URL">Live Demo ↗</a> ·
+<a href="REPOSITORY_URL">Source Code ↗</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="left">04. Project Four</h3>
+
+<a href="PROJECT_URL">
+  <img src="PROJECT_IMAGE_URL"
+  width="100%"
+  alt="Project Four preview"/>
+</a>
+
+**What it does**
+
+Showcase another project you're proud
+of and explain what you learned.
+
+**Built with**
+
+`HTML` `CSS` `JavaScript`
+
+<a href="PROJECT_URL">Live Demo ↗</a> ·
+<a href="REPOSITORY_URL">Source Code ↗</a>
+
+</td>
+</tr>
+</table>
+
+<br/> -->
+
+
+The skills I know to apply in projects.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,html,css,arduino,py,pycharm" />
+</p>
+
+
+
+
+A few milestones that represent my growth and journey.
+
+| SymPredAI Launch | The offical launch of my first AI powered website | 2026 |
+|:--|:--|:--:|
+| DVSF Placing | 3rd Place | 2026 |
+| Merck Science Achievement Award | 2026 |
+
+<br/>
+
+
+
+## 05 / GitHub activity
+
+<p align="center">
+  <img width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=9275BE&icon_color=A88BD1&text_color=625A70" />
+  <img width="49%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9275BE&text_color=625A70" />
+</p>
+
+<p align="center">
+  <img width="90%"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=FFFFFF&ring=9275BE&fire=B49AD9&currStreakLabel=9275BE&sideLabels=625A70&dates=888888" />
+</p>
+
+<br/> -->
+
+
+
+<p align="center">
+  Thanks for visiting my profile ♡
+</p>
