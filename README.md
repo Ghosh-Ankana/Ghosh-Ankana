@@ -4,12 +4,11 @@
   <b>Interested in Engineering | Creative Thinker | Problem Solver</b>
 </p> -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=A88BD1&width=435&lines=Interested+in+Engineering;SymPredAI+Developer;1st+Place+Computer+Science+DCSF+2026;3rd+Place+Computer+Science+DVSF+2026;Pennsylvania+Association+of+School+Retirees+Award+2026;Merck+Science+Achievement+Award+2026)](https://git.io/typing-svg)
+<p align="center">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&color=A88BD1&width=435&lines=Interested+in+Engineering;SymPredAI+Developer;1st+Place+Computer+Science+DCSF+2026;3rd+Place+Computer+Science+DVSF+2026;Pennsylvania+Association+of+School+Retirees+Award+2026;Merck+Science+Achievement+Award+2026)](https://git.io/typing-svg) </p>
 
 
 <br/>
-
-
 I am currently a freshman and have been coding since 4th grade.
 The first code that caught my attention was the library of Python Turtle :)
 
@@ -132,33 +131,30 @@ The skills I know to apply in projects.
 
 
 
-
 A few milestones that represent my growth and journey.
 
 | SymPredAI Launch | The offical launch of my first AI powered website | 2026 |
 |:--|:--|:--:|
 | DVSF Placing | 3rd Place | 2026 |
-| Merck Science Achievement Award | 2026 |
+| Merck Science Achievement Award | Recognition | 2026 |
 
 <br/>
 
 
 
-## 05 / GitHub activity
-
 <p align="center">
   <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=9275BE&icon_color=A88BD1&text_color=625A70" />
+    src="https://github-readme-stats.vercel.app/api?username=ghosh-ankana&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=9275BE&icon_color=A88BD1&text_color=625A70" />
   <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9275BE&text_color=625A70" />
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghosh-ankana&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=9275BE&text_color=625A70" />
 </p>
 
 <p align="center">
   <img width="90%"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=FFFFFF&ring=9275BE&fire=B49AD9&currStreakLabel=9275BE&sideLabels=625A70&dates=888888" />
+    src="https://github-readme-streak-stats.herokuapp.com/?user=ghosh-ankana&hide_border=true&background=FFFFFF&ring=9275BE&fire=B49AD9&currStreakLabel=9275BE&sideLabels=625A70&dates=888888" />
 </p>
 
-<br/> -->
+<br/> 
 
 
 
