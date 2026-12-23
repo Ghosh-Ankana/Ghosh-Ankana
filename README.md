@@ -47,7 +47,7 @@ A website to democratize health knowledge by using human-centered design, and ex
 
 </td>
 
-
+<br/>
 
 <!-- <td width="50%" valign="top">
 
@@ -135,6 +135,8 @@ The skills I know to apply in projects.
 </p>
 
 <br/>
+
+
 
 A few milestones that represent my growth and journey.
 
