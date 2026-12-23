@@ -37,7 +37,7 @@ const developer = {
 <a href="https://github.com/Ghosh-Ankana/SymPredAI">
 </a>
 
-A website to democratize health knowledge by using human-centered design, and explainable AI to make complex health information understandable, empowering informed learning and health literacy while remaining strictly educational and not a tool for medical diagnosis.
+SymPredAI is an experimental health education prototype that uses machine learning models evaluated on synthetic data to explore how symptom-related information can be presented more clearly. It is not clinically validated and is not intended to diagnose medical conditions.
 
 
 
