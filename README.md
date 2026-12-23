@@ -27,7 +27,6 @@ const developer = {
 
 <br/>
 
-A collection of projects brought from ideas.
 
 <table>
 <tr>
@@ -47,6 +46,8 @@ A website to democratize health knowledge by using human-centered design, and ex
 <a href="https://sympredai.onrender.com">Live Demo ↗</a> ·
 
 </td>
+
+
 
 <!-- <td width="50%" valign="top">
 
@@ -133,7 +134,7 @@ The skills I know to apply in projects.
   <img src="https://skillicons.dev/icons?i=js,html,css,arduino,py,pycharm" />
 </p>
 
-
+<br/>
 
 A few milestones that represent my growth and journey.
 
