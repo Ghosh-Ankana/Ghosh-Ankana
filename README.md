@@ -139,7 +139,7 @@ The skills I know to apply in projects.
 <br/>
 
 
-| SymPredAI Launch | The offical launch of my first AI powered website | 2026 |
+| SymPredAI Gen 1 | Prototype version for user testing and feedback | 2026 |
 |:--|:--|:--:|
 | DVSF Placing | 3rd Place | 2026 |
 | Merck Science Achievement Award | Recognition | 2026 |
