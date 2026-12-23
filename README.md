@@ -39,6 +39,8 @@ const developer = {
 
 SymPredAI is an experimental health education prototype that uses machine learning models evaluated on synthetic data to explore how symptom-related information can be presented more clearly. It is not clinically validated and is not intended to diagnose medical conditions.
 
+Note: Currently, this project operates as a controlled demonstration using fictional scenarios and a restricted educational mode.
+
 
 
 `Python` `HTML` `CSS`
